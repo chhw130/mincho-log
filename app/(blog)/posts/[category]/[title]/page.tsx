@@ -62,7 +62,7 @@ const page = async ({ params: { category, title } }: PageParams) => {
   return (
     <Box display={['block', 'block', 'flex']}>
       <PostProgressBar />
-      <Box margin={['0 0.5rem', '0 1rem', '0 1rem']}>
+      <Box flex={1} minW={0} margin={['0 0.5rem', '0 1rem', '0 1rem']}>
         <PostDetailHeader
           title={parsingData.title}
           date={parsingData.date}
