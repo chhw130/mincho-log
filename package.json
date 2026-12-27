@@ -51,5 +51,8 @@
     "prettier": "^3.3.3",
     "vitest": "^2.1.4"
   },
-  "packageManager": "yarn@4.9.1"
+  "packageManager": "yarn@4.9.1",
+  "engines": {
+    "node": "26.x"
+  }
 }
